@@ -11,7 +11,7 @@ CREATE TABLE bookings (
 
     FOREIGN KEY (user_id) REFERENCES users(id),
     FOREIGN KEY(parking_lot_id) REFERENCES parking_lots(id),
-    FOREIGN KEY (parking_slot_id) REFERENCES parking_slots(id),
+    FOREIGN KEY (parking_slot_id) REFERENCES parking_slots(id)
 
 
 );
